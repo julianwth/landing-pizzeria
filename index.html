@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Real</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        /* --- AJUSTE DE IMÁGENES --- */
+        .card-pizza .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .card-pizza {
+            transition: transform 0.3s;
+            border: none;
+        }
+
+        .card-pizza:hover {
+            transform: translateY(-10px);
+        }
+
+        .btn-pizza {
+            background-color: #ff4d4d;
+            border: none;
+            color: white;
+        }
+
+        .btn-pizza:hover {
+            background-color: #e60000;
+            color: white;
+        }
+
+        /* Estilo para el mapa */
+        .map-container {
+            filter: grayscale(100%) invert(92%) contrast(83%);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🍕 PIZZA REAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <h1 class="display-2 fw-bold mb-3">La mejor pizza de la ciudad</h1>
+                    <p class="lead mb-4">Ingredientes 100% frescos, hechas a la leña con masa artesanal y el toque
+                        secreto que ya conoces.</p>
+                    <a href="#menu" class="btn btn-pizza btn-lg px-5 py-3 fw-bold">VER MENÚ</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Nuestras Especialidades</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-pizza shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=1760"
+                            class="card-img-top" alt="Pepperoni">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Pepperoni Clásica</h5>
+                            <p class="card-text text-muted">Doble porción de pepperoni y queso mozzarella fundido.</p>
+                            <h4 class="text-danger fw-bold">$149.00</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pizza shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981"
+                            class="card-img-top" alt="Hawaiana">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Hawaiana Especial</h5>
+                            <p class="card-text text-muted">Queso mozzarella, jamón cocido y piña fresca.</p>
+                            <h4 class="text-danger fw-bold">$199.00</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pizza shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?q=80&w=1935"
+                            class="card-img-top" alt="Vegetariana">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Vegetariana</h5>
+                            <p class="card-text text-muted">Pimientos, champiñones, aceitunas y espinaca fresca.</p>
+                            <h4 class="text-danger fw-bold">$159.00</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Visítanos en CDMX</h2>
+            <div class="row align-items-center">
+                <div class="col-md-5 mb-4 mb-md-0">
+                    <h3 class="fw-bold">Nuestra Sucursal</h3>
+                    <p class="text-muted">Ven a disfrutar del auténtico sabor a la leña en un ambiente familiar.</p>
+                    <p>
+                        <strong>Dirección:</strong> Av. Paseo de la Reforma #1234, Col. Juárez, Cuauhtémoc, CDMX.
+                        <br>
+                        <small class="text-muted">(Dirección ficticia)</small>
+                    </p>
+                    <p><strong>Horario:</strong> Lunes a Domingo - 12:00 PM a 10:00 PM</p>
+                </div>
+                <div class="col-md-7">
+                    <div class="map-container shadow">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15050.315354972236!2d-99.17189196328124!3d19.430046599999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff35f5f5f5f5%3A0x1234567890abcdef!2sAngel%20de%20la%20Independencia!5e0!3m2!1ses-419!2smx!4v1712710000000!5m2!1ses-419!2smx"
+                            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 text-center bg-light">
+        <div class="container">
+            <div class="p-5 bg-dark text-white rounded-5 shadow">
+                <h2 class="fw-bold mb-3">¿Hambre de verdad? No lo pienses más, ordena la tuya.</h2>
+                <p class="mb-4">Haz tu pedido ahora mismo por WhatsApp y recibe un 10% de descuento.</p>
+
+                <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                    <a href="https://wa.me/52xxxxxxx?text=Hola!%20Quiero%20pedir%20una%20pizza" target="_blank"
+                        class="btn btn-success btn-lg px-5 py-3 fw-bold shadow">
+                        ORDENAR POR WHATSAPP 
+                    </a>
+
+
+                    <a href="mailto:julianwth0@gmail.com?subject=Contacto%20Pizza%20Real&body=Hola,%20quisiera%20más%20información..."
+                        class="btn btn-outline-light btn-lg px-5 py-3 fw-bold shadow">
+                        ENVIAR CORREO
+                    </a>
+                </div>
+
+                <p class="mt-4 text-secondary small">Para otros temas o facturación, mándanos un correo electrónico.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-secondary py-4 text-center">
+        <div class="container">
+            <p class="mb-0">© 2026 Pizza Real. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
